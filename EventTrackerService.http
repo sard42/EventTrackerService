@@ -1,0 +1,7 @@
+@EventTrackerService_HostAddress = http://localhost:5039
+
+GET {{EventTrackerService_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
